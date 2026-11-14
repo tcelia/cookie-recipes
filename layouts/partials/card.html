@@ -1,5 +1,5 @@
 <a class="card" href="{{ .RelPermalink }}">
   <h3>{{ .Title }}</h3>
   <p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}</p>
-  <span class="meta">{{ range first 3 .Params.tags }}#{{ . }} {{ end }}</span>
+  <span class="meta">{{ with .Params.tags }}{{ range first 3 . }}#{{ . }} {{ end }}{{ end }}</span>
 </a>
