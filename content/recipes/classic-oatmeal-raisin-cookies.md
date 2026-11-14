@@ -1,7 +1,7 @@
 ---
 title: "Classic Oatmeal Raisin Cookies"
 description: "Oatmeal can actually be good."
-date: 2026-11-20
+date: 2026-11-01
 tags: ["oatmeal", "soft"]
 ---
 
