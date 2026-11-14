@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="recipe">
+  <p><a href="{{ "/" | relURL }}">← All cookies</a></p>
+  <h1>{{ .Title }}</h1>
+  <p>
+    {{ range .Params.tags }}
+      <a class="tag" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ . }}</a>
+    {{ end }}
+  </p>
+  {{ .Content }}
+</article>
+{{ end }}

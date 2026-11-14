@@ -1,0 +1,40 @@
+- title: Chewy Chocolate Chip Cookies
+  date: 2026-11-14
+  description: Crisp edges, soft centers, and plenty of chocolate.
+  tags: [chocolate, chewy]
+  prep_time: 15 min
+  bake_time: 10 min
+  makes: 24 cookies
+  ingredients:
+    - 2 1/4 cups all-purpose flour
+    - 1 tsp baking soda
+    - 1 cup butter, softened
+    - 3/4 cup brown sugar
+    - 1/2 cup white sugar
+    - 2 eggs
+    - 2 cups chocolate chips
+  steps:
+    - Preheat oven to 375°F (190°C).
+    - Cream butter and sugars, then beat in eggs.
+    - Mix in flour and baking soda, then fold in chocolate chips.
+    - Scoop onto a baking sheet and bake 9-11 minutes.
+
+- title: Classic Oatmeal Raisin Cookies
+  date: 2026-11-20
+  description: Oatmeal can actually be good.
+  tags: [oatmeal, soft]
+  prep_time: 15 min
+  bake_time: 12 min
+  makes: 30 cookies
+  ingredients:
+    - 1 cup butter, softened
+    - 1 cup brown sugar
+    - 2 eggs
+    - 3 cups rolled oats
+    - 1 1/2 cups flour
+    - 1 cup raisins
+  steps:
+    - Preheat oven to 350°F (175°C).
+    - Cream butter and sugar, then beat in eggs.
+    - Stir in flour and oats, then fold in raisins.
+    - Bake 10-12 minutes.
