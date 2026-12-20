@@ -1,45 +1,64 @@
-from pathlib import Path
-import re
-import yaml
 import json
+import re
+from pathlib import Path
+
+import yaml
 
 out_dir = Path("content/recipes")
 out_dir.mkdir(parents=True, exist_ok=True)
 
+# Clear previously generated recipe pages (keeps any file starting with "_")
+for old in out_dir.glob("*.md"):
+    if not old.name.startswith("_"):
+        old.unlink()
+
 with open("recipes.yaml", encoding="utf-8") as f:
     recipes = yaml.safe_load(f)
 
-for r in recipes:
-    slug = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-")
-    tags = ", ".join(f'"{t}"' for t in r.get("tags", []))
-    ingredients = "\n".join(f"- {i}" for i in r["ingredients"])
+
+def format_ingredients(items):
+    """Accepts a plain list of strings, or a list of {group, items} blocks."""
+    parts = []
+    for item in items:
+        if isinstance(item, dict):
+            parts.append(f"### {item['group']}\n\n" + "\n".join(f"- {i}" for i in item["items"]))
+        else:
+            parts.append(f"- {item}")
+    # Plain lists stay one block; grouped lists get a blank line between groups
+    if items and isinstance(items[0], dict):
+        return "\n\n".join(parts)
+    return "\n".join(parts)
+
+
+for position, r in enumerate(recipes, 1):
+    slug = re.sub(r"[^a-z0-9]+", "-", r["title"].lower()).strip("-") + f"-{int(r['year'])}"
+    ingredients = format_ingredients(r["ingredients"])
     steps = "\n".join(f"{n}. {s}" for n, s in enumerate(r["steps"], 1))
 
-    details = []
-    if r.get("prep_time"):
-        details.append(f"**Prep:** {r['prep_time']}")
-    if r.get("bake_time"):
-        details.append(f"**Bake:** {r['bake_time']}")
-    if r.get("makes"):
-        details.append(f"**Makes:** {r['makes']}")
-    details_line = " | ".join(details)
+    front = [
+        f"title: {json.dumps(r['title'])}",
+        f"year: {int(r['year'])}",
+        f"weight: {position}",
+    ]
+    if r.get("image"):
+        front.append(f"image: {json.dumps(r['image'])}")
+
+    makes = f"**Makes:** {r['makes']}\n\n" if r.get("makes") else ""
+    notes = f"\n**Notes:** {r['notes']}\n" if r.get("notes") else ""
 
     text = f"""---
-title: "{r['title']}"
-description: {json.dumps(r.get('description', ''))}
-date: {r['date']}
-tags: [{tags}]
+{chr(10).join(front)}
 ---
 
-{details_line}
+{r.get('story', '').strip()}
 
-## Ingredients
+{makes}## Ingredients
 
 {ingredients}
 
-## Instructions
+## Directions
 
 {steps}
-"""
+{notes}"""
     (out_dir / f"{slug}.md").write_text(text, encoding="utf-8")
     print("Wrote", slug)

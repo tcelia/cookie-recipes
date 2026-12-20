@@ -1,24 +1,27 @@
 {{ define "main" }}
 <section class="hero">
-  <h1>Cookie Recipes</h1>
-  <p>Tried-and-true cookies, from chewy classics to holiday favorites.</p>
+  <h1>Celia Family Christmas Cookie Recipes</h1>
+  <img class="hero-img" src="{{ "images/landing_main.png" | relURL }}" alt="A plate of homemade cookies">
+  <p>Recipes for the people we love</p>
 </section>
 
-<section>
-  <h2>Browse by type</h2>
-  <p class="tag-list">
-    {{ range site.Taxonomies.tags.Alphabetical }}
-      <a class="tag" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} ({{ .Count }})</a>
-    {{ end }}
-  </p>
-</section>
+{{ range site.Params.years }}
+  {{ $year := . }}
+  {{ $recipes := where (where site.RegularPages "Section" "recipes") "Params.year" $year }}
+  <section id="year-{{ $year }}">
+        <h2 class="year-heading">{{ $year }}</h2>
+    {{ $intros := site.Params.intros | default dict }}
+    {{ with index $intros (string $year) }}<div class="year-intro">{{ . | markdownify }}</div>{{ end }}
 
-<section>
-  <h2>Latest recipes</h2>
-  <div class="grid">
-    {{ range (where site.RegularPages "Section" "recipes") }}
-      {{ partial "card.html" . }}
+    {{ if $recipes }}
+      <div class="grid">
+        {{ range $recipes.ByWeight }}
+          {{ partial "card.html" . }}
+        {{ end }}
+      </div>
+    {{ else }}
+      <p class="empty">Coming soon.</p>
     {{ end }}
-  </div>
-</section>
+  </section>
+{{ end }}
 {{ end }}

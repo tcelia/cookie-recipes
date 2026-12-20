@@ -2,11 +2,10 @@
 <article class="recipe">
   <p><a href="{{ "/" | relURL }}">← All cookies</a></p>
   <h1>{{ .Title }}</h1>
-  <p>
-    {{ range .Params.tags }}
-      <a class="tag" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ . }}</a>
-    {{ end }}
-  </p>
+  <p class="year-label">{{ .Params.year }}</p>
+  {{ with .Params.image }}
+    <img class="recipe-img" src="{{ . | relURL }}" alt="{{ $.Title }}">
+  {{ end }}
   {{ .Content }}
 </article>
 {{ end }}

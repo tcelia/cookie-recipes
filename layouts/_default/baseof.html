@@ -7,16 +7,17 @@
   <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="{{ "/" | relURL }}">🍪 {{ site.Title }}</a>
+    <header class="site-header">
+    <a class="logo" href="{{ site.Home.RelPermalink }}">🍪 {{ site.Title }}</a>
     <nav>
-      <a href="{{ "/" | relURL }}">Home</a>
-      <a href="{{ "recipes/" | relURL }}">All recipes</a>
+      {{ range site.Params.years }}
+        <a href="{{ site.Home.RelPermalink }}#year-{{ . }}">{{ . }}</a>
+      {{ end }}
     </nav>
   </header>
   <main>
     {{ block "main" . }}{{ end }}
   </main>
-  <footer>Baked with Hugo</footer>
+  <footer>Baked with Love</footer>
 </body>
 </html>

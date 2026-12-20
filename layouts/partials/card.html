@@ -1,5 +1,11 @@
 <a class="card" href="{{ .RelPermalink }}">
-  <h3>{{ .Title }}</h3>
-  <p>{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 120 }}{{ end }}</p>
-  <span class="meta">{{ with .Params.tags }}{{ range first 3 . }}#{{ . }} {{ end }}{{ end }}</span>
+  {{ with .Params.image }}
+    <img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy">
+  {{ else }}
+    <div class="no-img">🍪</div>
+  {{ end }}
+  <div class="card-body">
+    <h3>{{ .Title }}</h3>
+    <p>{{ .Summary | plainify | truncate 110 }}</p>
+  </div>
 </a>

@@ -1,40 +1,405 @@
-- title: Chewy Chocolate Chip Cookies
-  date: 2026-11-14
-  description: Crisp edges, soft centers, and plenty of chocolate.
-  tags: [chocolate, chewy]
-  prep_time: 15 min
-  bake_time: 10 min
-  makes: 24 cookies
-  ingredients:
-    - 2 1/4 cups all-purpose flour
-    - 1 tsp baking soda
-    - 1 cup butter, softened
-    - 3/4 cup brown sugar
-    - 1/2 cup white sugar
-    - 2 eggs
-    - 2 cups chocolate chips
-  steps:
-    - Preheat oven to 375°F (190°C).
-    - Cream butter and sugars, then beat in eggs.
-    - Mix in flour and baking soda, then fold in chocolate chips.
-    - Scoop onto a baking sheet and bake 9-11 minutes.
+- title: Caramelized Gochujang Cookies
+  year: 2026
+  image: images/caramelized_gochujang.png
+  makes: 8 large cookies
+  # TODO: your blurb broke off at "No matter..." - finish that sentence in the story below
+  story: |
+    **Arirang: What is your love song?**
 
-- title: Classic Oatmeal Raisin Cookies
-  date: 2026-11-20
-  description: Oatmeal can actually be good.
-  tags: [oatmeal, soft]
-  prep_time: 15 min
-  bake_time: 12 min
-  makes: 30 cookies
+    I truly think that everyone in life should be a “sucker” for something.
+
+    Life can be disappointing and tough and messy—everyone needs something that brings them an endless well of joy. For me, it’s BTS.
+
+    I am truly a sucker for BTS.
+
+    맛있는!
+
+    Gochujang, the fermented Korean chile paste, offers intrigue in this otherwise classic chewy sugar cookie. A gentle amount of ground cinnamon lends snickerdoodle vibes, and the dough is raked through with ripples of clay-red gochujang “caramel,” in which brown sugar and butter mellow the chile’s heat. Mixing this dough by hand is highly recommended for the most defined crinkles and the chewiest texture.
+  ingredients:
+    - ½ cup (8 tablespoons) unsalted butter, very soft
+    - 2 packed tablespoons dark brown sugar
+    - 1 heaping tablespoon gochujang
+    - 1 cup granulated sugar
+    - 1 large egg, at room temperature
+    - ½ teaspoon coarse kosher salt or ¾ teaspoon kosher salt (such as Diamond Crystal)
+    - ¼ teaspoon ground cinnamon
+    - 1 teaspoon vanilla extract
+    - ½ teaspoon baking soda
+    - 1 ½ cups all-purpose flour
+  steps:
+    - "In a small bowl, stir together 1 tablespoon butter, the brown sugar and gochujang until smooth. Set aside for later, at room temperature."
+    - "In a large bowl, by hand, whisk together the remaining 7 tablespoons butter, the granulated sugar, egg, salt, cinnamon and vanilla until smooth, about 1 minute. Switch to a flexible spatula and stir in the baking soda. Add the flour and gently stir to combine. Place this large bowl in the refrigerator until the dough is less sticky but still soft and pliable, 15 to 20 minutes."
+    - "While the dough is chilling, heat the oven to 350° and line 2 large sheet pans with parchment."
+    - "Remove the dough from the refrigerator. In 3 to 4 separately spaced out blobs, spoon the gochujang mixture over the cookie dough. Moving in long circular strokes, swirl the gochujang mixture into the cookie dough so you have streaks of orange-red rippled throughout the beige. Be sure not to overmix at this stage, as you want wide, distinct strips of gochujang."
+    - "Use an ice cream scoop to plop out ¼-cup rounds spaced at least 3 inches apart on the sheet pans. (You should get 4 to 5 cookies per pan.) Bake until lightly golden at the edges and dry and set in the center, 11 to 13 minutes, rotating the pans halfway through. Let cool completely on the sheet pan; the cookies will flatten slightly and continue cooking as they cool."
+  notes: The cookies will keep in an airtight container at room temperature for up to 2 days.
+
+- title: Iced Oatmeal Cookies
+  year: 2026
+  image: images/iced_oatmeal.png
+  makes: 15 cookies
+  # TODO: your blurb ended with "so good that they'll…….?." - finish that sentence in the story below
+  story: |
+    **Hono’s American Cooking School**
+
+    For the past two summers, our American friend, Hugh, and our Japanese friend, Hono, have made the trip from Osaka to Chicago to spend time with us. The visits are full of late nights (with Tony bartending as the giggles get louder), movie marathons, playing tourist, and lots of cooking.
+
+    Once we get in the kitchen, the trips turn into cultural culinary exchanges. Hono makes us cozy tofu broths with soba noodles, simple salads dotted with fresh herbs (plucked straight from Katie’s gardens), and rich, golden curry poured generously over sticky mountains of fluffy rice.
+
+    And Hono always asks us to teach her how to make American food.
+
+    While Tony shows her the secrets of lace-edged Detroit style pizzas and smoked ribs that take a full day of magic to perfect (and require a Hamm’s in hand), Katie bakes classic cookies. The kind of cookies that are so nostalgic, so engrained in growing up as an American that, with one bite, they send you straight back to your childhood. This year, that included these iced oatmeal cookies.
+
+    Oatmeal cookies first appeared in the 1890s, at a time when American industry was heavily promoting the newly invented rolled oats. This will become your favorite way to use rolled oats. Chewy and soft, sweetened with a glossy coat of melted icing and the perfect dash of cinnamon.
+  ingredients:
+    - group: For the cookies
+      items:
+        - 1 cup old-fashioned rolled oats
+        - 1 cup all-purpose flour
+        - ¼ teaspoon kosher salt
+        - ½ cup granulated sugar
+        - ¼ packed cup light brown sugar
+        - 1 large egg, at room temperature
+        - 2 teaspoons ground cinnamon
+        - 1 teaspoon pure vanilla extract
+        - ½ teaspoon baking soda
+        - 4 tablespoons unsalted butter, melted
+    - group: For the glaze
+      items:
+        - ¾ cup confectioners’ sugar
+        - 5 teaspoons whole or oat milk, plus more as needed
+  steps:
+    - "Heat the oven to 350° and line a large cookie sheet with parchment."
+    - "In a bowl, combine the oats, flour and salt. In the bowl of a stand mixer fitted with the whisk attachment, beat both sugars with the egg, cinnamon, vanilla and baking soda on high speed, scraping the bowl as needed, until glossy, pale and thick, a full 2 minutes. Reduce the speed to medium. Very slowly drizzle in the melted butter and whisk until thoroughly incorporated. Add the oat mixture and gently fold by hand using a wooden spoon or rubber spatula just until incorporated, being careful not to overmix."
+    - "Using a small cookie scoop or two spoons, drop 15 golf ball-size mounds of dough onto the sheet pan, spacing them at least 2 inches apart. Bake until the edges and surface are set and lightly golden brown, but the center is still gooey, 12 to 14 minutes. Remove from the oven and immediately rap the cookie sheet on the counter or stovetop a couple of times to help the cookies flatten a little more, and cool on the sheet for 5 minutes."
+    - "In a small bowl, mix the confectioners’ sugar and milk using a fork until the icing is completely smooth and very thick but still moves if you tilt the bowl. Add more milk in small increments as needed. Dip only the very tops of the cookies into the bowl of icing, leaving the deeper cracks in the cookies uncoated and allowing any excess icing to drip back into the bowl. Flip the cookies over and return them to the cookie sheet to allow the icing to harden, 10 to 15 minutes."
+  notes: The iced cookies will keep in an airtight container at room temperature for up to 1 week.
+
+- title: Peanut Butter Blossoms
+  year: 2026
+  image: images/peanut_butter_blossoms.jpg
+  makes: 36 cookies
+  story: |
+    **Tony’s favorite cookie**
+
+    There is an old saying "not all heroes wear capes". As you eat these cookies, I want you to think of Tony heroically turning down lesser cookies to ensure you all got peanut butter blossoms again.
+  ingredients:
+    - ½ cup granulated sugar
+    - ½ cup packed brown sugar
+    - ½ cup creamy peanut butter
+    - ½ cup salted butter, softened
+    - 1 large egg
+    - 1 ½ cups all-purpose flour
+    - ¾ teaspoon baking soda
+    - ½ teaspoon baking powder
+    - Additional granulated sugar
+    - 36 kisses, unwrapped
+  steps:
+    - "Heat oven to 375°F."
+    - "In a large bowl, beat ½ cup granulated sugar, the brown sugar, peanut butter, the butter and egg with an electric mixer on medium speed, or mix with a spoon, until well blended. Stir in flour, baking soda and baking powder until thoroughly blended and dough forms."
+    - "Shape dough into 1-inch balls; roll in additional granulated sugar. Place on ungreased cookie sheets, about 2 inches apart."
+    - "Bake one cookie sheet at a time for 8 to 10 minutes or until edges are light golden brown. Remove from the oven and immediately press 1 milk chocolate candy in the center of each cookie. Remove from cookie sheet to cooling rack. Repeat with additional cookie sheets."
+    - "Cool cookies until chocolate candies are set up, about 1 hour. Store in an airtight container in a single layer between sheets of waxed paper."
+
+- title: Cinnamon Toast Crunchies
+  year: 2026
+  image: images/cinnamon_toast_crunchies.png
+  makes: 60 small cookies
+  story: |
+    **Churros on the beach at midnight**
+
+    There’s no wrong way to enjoy these crunchies: by the handful, topping some ice cream, or in a big bowl of milk.
+  ingredients:
+    - ¼ cup sugar
+    - 1 tablespoon cinnamon
+    - Pinch of salt
+    - 6 tablespoons unsalted butter, melted
+    - 6 slices white bread, crusts removed and cut into 1-inch squares
+  steps:
+    - "Heat the oven to 350 degrees. In a small bowl, stir together the sugar, cinnamon and salt. Stir ¼ cup of the cinnamon sugar into the butter. (Reserve the remaining tablespoon of cinnamon sugar.)"
+    - "Place the bread in a large bowl. Slowly stream in the butter while gently tossing. Continue to toss until evenly coated."
+    - "Arrange the bread in a single layer on a parchment-lined sheet pan. Bake until crisp and firm to the touch, 15 to 20 minutes. Sprinkle with the remaining tablespoon of cinnamon sugar and let cool."
+  notes: Store at room temperature in an airtight container for up to 2 days.
+
+- title: Ginger Chocolate Cherry Cookies
+  year: 2026
+  image: images/ginger_chocolate_cherry.png
+  makes: 24 cookies
+  story: |
+    Write the story of these cookies here.
+  ingredients:
+    - ½ cup turbinado sugar
+    - ¾ cup granulated sugar
+    - 6 tablespoons unsalted butter, melted and warm
+    - 2 tablespoons avocado, or other neutral, oil
+    - 2 tablespoons Dutch-process cocoa powder
+    - 2 ¼ teaspoons ground ginger
+    - 1 teaspoon ground cinnamon
+    - ½ teaspoon freshly grated nutmeg
+    - ¾ teaspoon fine salt
+    - ¼ cup unsulfured molasses
+    - 1 large egg
+    - 1 ¾ cups all-purpose flour
+    - 1 ¾ teaspoons baking soda
+    - 1 cup roughly chopped milk chocolate bar
+    - ½ cup dried cherries or cranberries, roughly chopped
+  steps:
+    - "Place racks in the top and bottom thirds of the oven and heat the oven to 325°. Line 2 sheet pans with parchment paper. Put the turbinado sugar in a shallow bowl and set aside."
+    - "To a large bowl, add the granulated sugar, butter, oil, cocoa powder, ginger, cinnamon, nutmeg, and salt, and whisk to combine."
+    - "Add the molasses and egg to the bowl, and whisk until smooth. Add the flour and baking soda, and stir with a rubber spatula until a few streaks of flour remain."
+    - "Add the chopped chocolate and cherries, and stir until well-combined and the flour is completely incorporated and no longer streaky."
+    - "Portion the cookies into 24 balls that are roughly 2 tablespoons each, roll them in the turbinado sugar, and place them on the prepared baking sheets, 12 cookies per sheet."
+    - "Bake the cookies for 15 to 17 minutes, rotating the sheets from front to back and top to bottom halfway through, until crackly on top but still quite soft in the center. Cool the cookies completely on the baking sheets, then store in an airtight container at room temperature for up to 4 days."
+
+- title: Rainbow Doll Marshmallows
+  year: 2026
+  image: images/rainbow_marshmallows.png
+  makes: 36 marshmallows
+  story: |
+    Protect the Dolls!
+
+    Dream come true! Walking the parade with my friends. Plastique tiara and Monet
+  ingredients:
+    - 1 cup water, divided
+    - 2 (¼-ounce) envelopes unflavored gelatin
+    - 1½ cups granulated sugar
+    - 1 cup light corn syrup
+    - ¼ teaspoon salt
+    - 2 teaspoons vanilla extract
+    - 1 cup confectioners’ sugar
+    - ¼ cup cornstarch
+  steps:
+    - "Lightly grease an 8 or 9-inch square baking dish with nonstick cooking spray or brush with vegetable oil. I also recommend lightly greasing a spatula. (If you don’t have a nonstick pan, lightly dust it with cornstarch after greasing it or fully line it with parchment paper or plastic wrap and grease it lightly.)"
+    - "Pour ½ cup of water into the bowl of a stand mixer fitted with the whisk attachment. Sprinkle the gelatin over the top of the water and set aside to hydrate while making the syrup."
+    - "In a saucepan, combine the granulated sugar, corn syrup, salt, and remaining ½ cup of water. Place over medium heat. Stir until the sugar dissolves and the mixture comes to a boil. Place a candy thermometer into the syrup and continue boiling, without stirring, until the mixture reaches 240°F, 5 to 8 minutes. Immediately remove from the heat. Let the syrup sit for a minute or so until it stops bubbling."
+    - "Turn the mixer with the bloomed gelatin in the bowl on low speed, and slowly pour the hot syrup into the gelatin. Once all of the syrup has been added, gradually increase the speed to high."
+    - "Quickly beat in the vanilla, and immediately transfer the marshmallow to the prepared pan. (WARNING: It will be sticky!) Use the greased spatula to spread the marshmallow evenly and smooth the top. Allow it to sit, uncovered at room temperature for at least 4 hours to set."
+    - "Whisk together the confectioners’ sugar and cornstarch in a small bowl, then place in a fine mesh sieve or sifter, and generously dust a cutting board with the mixture."
+    - "Carefully remove the slab of marshmallow from the pan and place it on the cutting board. Dust the top with the sugar mixture. Cut the marshmallow into squares, dusting the knife between each cut. Dredge the marshmallows with more of the dusting powder so they don't stick together. Marshmallows should be stored in an airtight container."
+
+- title: Rainbow Rave Cookies
+  year: 2025
+  image: images/rainbow_rave.png
+  makes: 24 cookies
+  story: |
+    **This was The Year of Indulgence.**
+
+    Our friend Kat skips New Year’s resolutions. Instead, she names the year; picking a single word that will come to exemplify the next 365 days. What she wants from the new year, what she needs from it, or what she hopes for.
+
+    Katie's 2025 was The Year of Indulgence. It was filled with house guests and kitchen dance parties, croissants and iced coffees, vintage shopping and whale watching. Burning the good candles, buying the good cheese, wearing the good dress, because life is precious and worth celebrating every day.
+
+    This cookie, polka-dotted with candy-coated chocolate and dressed in colorful, confetti-like sprinkles, is ready to celebrate with you. It's a little too much. It's a little too sweet, a little too many mix-ins, and a little too much of an indulgence.
+
+    ...And that's the whole point.
+  ingredients:
+    - ½ cup unsalted butter, melted
+    - ¾ cup granulated sugar
+    - ½ packed cup light or dark brown sugar
+    - 1¼ teaspoons kosher salt
+    - ½ teaspoon baking powder
+    - ½ teaspoon baking soda
+    - 1 large egg, straight from the fridge
+    - 1½ teaspoons pure vanilla extract
+    - 1 teaspoon clear (imitation) vanilla extract
+    - ¼ teaspoon almond extract
+    - 1⅔ cups all-purpose flour
+    - ½ cup mini M&M's, plus ¼ cup more for rolling
+    - ¼ cup large rainbow sprinkles, plus ½ cup more for rolling
+  steps:
+    - "Make the dough: In a medium bowl, using a silicone spatula, stir together the butter, granulated sugar, brown sugar, salt, baking powder and baking soda until the mixture looks like wet sand."
+    - "Add the egg and the extracts, and stir until smooth and evenly combined. (If you have time, let this mixture sit for 30 minutes, stirring twice. This dissolves some of the sugar and results in a chewier cookie.)"
+    - "Add the flour and stir until the mixture comes together into a soft dough. Add the M&Ms and sprinkles, and stir until evenly distributed."
+    - "Heat oven to 375 degrees. Line 2 sheet pans with parchment paper."
+    - "Portion and bake: Using a #40 cookie scoop or 2 spoons, divide the dough into 35-gram portions (about 2 tablespoons each). Roll each portion into a ball and flatten slightly into a 1-inch-thick disk. Mix together some M&Ms and sprinkles, and roll the disks in the mixture. Do not chill the disks before baking — these cookies are best baked the same day the dough is mixed."
+    - "Arrange disks 2 inches apart on prepared sheet pans. Bake until barely golden at the edges and just set in the center, 14 to 16 minutes. Using a spatula, immediately transfer to a wire rack to cool."
+  notes: Cookies keep for 3 days in an airtight container at room temperature.
+
+- title: Vietnamese Coffee Swirl Brownies
+  year: 2025
+  image: images/vietnamese_coffe_swirl.png
+  makes: 16 brownies
+  story: |
+    **The Husband Coffee Shop**
+
+    Every morning, I wake up and take Gizmo for a walk while Tony makes me a coffee (blonde roast, lots of sugar and half & half) and makes himself a cà phê sữa nóng.
+
+    He got hooked on the Vietnamese treat during our trip to Saigon a few years ago. The strong, hot coffee is served with a ribbon of condensed milk swirled through it. It's tradition—a habit picked up out of necessity when a French priest introduced coffee to Vietnam in 1857. Fresh milk was limited then, since the dairy industry was in its infancy, so the country used condensed milk to sweeten their dark roast.
+
+    This brownie is a sweet ode to Tony's morning cà phê sữa nóng ritual. Made with chocolate, strong espresso, and swirled with sweetened condensed milk cream cheese, this fudgy brownie is our new favorite.
+  ingredients:
+    - group: For the brownies
+      items:
+        - 1 cup unsalted butter, plus more for pan
+        - 8 ounces unsweetened chocolate, coarsely chopped
+        - 1 teaspoon instant espresso powder
+        - ¾ teaspoon fine sea salt
+        - 2 cups sugar
+        - 2 tablespoons Dutch-process, unsweetened cocoa powder
+        - 4 large eggs, room temperature
+        - 1 tablespoon vanilla extract
+        - 1 cup all-purpose flour
+        - ½ cup bittersweet chocolate chips (optional)
+    - group: For the topping
+      items:
+        - ⅔ cup cream cheese, softened
+        - 3 tablespoons sweetened condensed milk
+        - 1½ teaspoons ground espresso or dark roast coffee beans
+        - Flaky sea salt
+  steps:
+    - "Heat oven to 350 degrees. Butter a 9-inch baking pan and line with parchment paper, leaving 2 inches of overhang on two sides to use as handles later."
+    - "In a large heavy saucepan set over medium-low heat, combine the butter, chopped chocolate, instant espresso powder and salt. Let butter and chocolate melt, stirring occasionally. (Alternatively, using the microwave, melt the ingredients together in a microwave-safe bowl, in 30-second increments, until smooth, stirring between increments.)"
+    - "Whisk in sugar and cocoa powder until smooth, then whisk in eggs and vanilla. Finally, whisk in flour until no streaks remain. Using a spatula, fold in the chocolate chips, if using."
+    - "Scrape the mixture into the prepared pan and spread evenly."
+    - "To prepare the topping, using a whisk, beat together cream cheese and condensed milk in a small bowl until very smooth. Use a spatula to mix in ground espresso beans until just combined. (Don’t overmix: You want to see speckles.) Dollop on top of brownie batter in the pan and swirl with a knife or spatula, pulling up some of the brownie batter from beneath the topping for a marble effect. (For best results, both topping and brownie batter should be about the same temperature.) Sprinkle lightly with flaky sea salt."
+    - "Bake until the top is set, the center is soft and the edges start pulling away from the pan, 30 to 40 minutes. (Ceramic and glass pans will take about 5 minutes longer.) The top should look dry and firm when done, but a toothpick inserted into the center should come out slightly gooey."
+    - "Transfer the pan to a wire rack to cool completely. To get the neatest pieces, chill the brownies for 1 hour, then invert the whole slab of brownie onto a cutting board, peel off the parchment, and slice them, still upside down, into bars."
+
+- title: Dark 'N' Stormy
+  year: 2025
+  image: images/dark_n_stormy.png
+  makes: 24 cookies
+  story: |
+    **Nothing But Blue Skies From Now On**
+
+    2025 was a tricky one and, honestly, you deserve a drink for making it this far from next year.
+
+    This cookie is inspired by the Dark 'N' Stormy cocktail. The spicy and effervescent drink is a mix of dark rum, ginger beer, and a splash of lime juice. Legend has it, the drink was created by sailors who, conveniently, had a lot of dark rum and ginger beer handy. It was named a "Dark 'N' Stormy" for the look of it: the dark rum floats on top of the ginger beer in a highball glass, creating an ominous harbinger—a dark and stormy cloud.
+
+    The cookie translation of the Dark 'N' Stormy starts with chewy gingerbread dough. Rum-marinated crystallized ginger is chopped up and folded into the dough, then baked and dipped in a royal icing flavored with rum and garnished with lime zest.
+
+    Cheers to this cookie being the only dark 'n' stormy cloud in your 2026.
+  ingredients:
+    - group: For the cookies
+      items:
+        - 1 packed cup finely chopped crystallized ginger
+        - ¼ cup dark rum
+        - 3 cups all-purpose flour
+        - 2 teaspoons baking soda
+        - 2 teaspoons ground ginger
+        - 1 teaspoon ground cinnamon
+        - ½ teaspoon ground cloves
+        - ½ teaspoon ground cayenne
+        - ½ teaspoon kosher salt
+        - 1 cup lightly packed dark brown sugar
+        - ½ cup granulated sugar, plus about ½ cup more for rolling
+        - ½ cup unsalted butter, softened and cut into 8 tablespoons
+        - ⅓ cup unsulphured molasses
+        - 2 large eggs
+    - group: For the icing
+      items:
+        - 2 cups powdered sugar
+        - 2 tablespoons dark rum
+        - 2 tablespoons lime juice
+        - Kosher salt
+        - 2 limes
+  steps:
+    - "Heat oven to 350 degrees and line 3 baking sheets with parchment paper."
+    - "Prepare the mix-ins: In a small bowl, combine the chopped crystallized ginger and rum, and cover with plastic wrap. Microwave for 90 seconds or until the rum starts to boil. Stir, cover again and set aside."
+    - "Using a large bowl, add the flour, baking soda, ground ginger, cinnamon, ground cloves, cayenne and salt, and stir to combine. Set aside."
+    - "To a second large bowl, add the brown sugar, granulated sugar, butter and molasses. Use a wooden spoon to beat until the mixture becomes light in color, 4 to 5 minutes."
+    - "Add the eggs to the large bowl one at a time, mixing to incorporate each time. Add the dry ingredients in 3 batches, stirring after each to combine."
+    - "Strain any liquid from the bowl of crystalized ginger and discard, then add the ginger to the cookie dough and stir to evenly distribute."
+    - "Place about ½ cup granulated sugar on a plate. Roll 2 tablespoons of cookie dough in the sugar to coat it completely. Transfer to the baking sheet and gently press to slightly flatten. Repeat with the remaining dough, leaving 1 inch of space between cookies, with 8 cookies total on each baking sheet. Bake for exactly 12 minutes, and let cool on the tray for 5 minutes before transferring to a rack to cool completely."
+    - "Make the glaze: To a medium bowl, add the powdered sugar, dark rum, lime juice and a big pinch of kosher salt. Whisk until smooth. Place the cooling rack on top of the parchment-lined baking sheet and line up all cookies so they touch. Dip the cookies face down into the glaze, then zest limes over to finish. Allow the glaze to dry fully before serving."
+
+- title: Sunset Cookies
+  year: 2025
+  image: images/sunset.png
+  makes: 48 cookies
+  story: |
+    **August in Yachats**
+
+    In the hottest month of the year, we escaped the heavy Chicago heat and flew west to Portland. We drove another 4 hours westward to the rocky cliffside town of Yachats where we spent the next week hiking through mossy woods, watching Gizmo race through the Pacific surf, and falling asleep listening to the waves crash.
+
+    But my favorite thing to do was watching the sunset.
+
+    Every evening, Gizmo, Tony, and I would sit at the shore and watch the sun sink into the horizon and the sky turn from blue to yellow to orange to pink to gray. We tried to capture the colors of our summer sunsets in the marbled royal icing drizzled over the soft dough of this delicious orange citrus shortbread cookie.
+  ingredients:
+    - group: For the cookies
+      items:
+        - 2½ cups all-purpose flour
+        - 1½ teaspoons ground cinnamon
+        - 1½ teaspoons ground ginger
+        - ½ teaspoon baking powder
+        - ½ teaspoon kosher salt
+        - ¾ cup unsalted butter, at room temperature
+        - 1 cup granulated sugar
+        - 2 tablespoons freshly grated orange zest (from about 2 large navel oranges)
+        - 2 teaspoons vanilla extract
+        - 1 large egg, at room temperature
+    - group: For the royal icing
+      items:
+        - 6 cups powdered sugar (1½ pounds)
+        - 6 tablespoons meringue powder
+        - 4 different colors of gel food coloring
+        - ⅔ cup of water
+  steps:
+    - "Make the cookies: In a medium bowl, whisk together flour, cinnamon, ginger, baking powder and salt."
+    - "In a large bowl using an electric mixer on medium speed, beat together butter, granulated sugar, orange zest, vanilla extract and egg. Add flour mixture to butter mixture, and beat until combined."
+    - "Set a 12-by-16-inch sheet of parchment paper on a work surface. Set the dough on top and cover with another piece of parchment. Roll dough into an even ¼-inch-thick rectangle, squaring off the edges. Set the dough, still sandwiched in parchment, on a rimmed baking sheet and refrigerate until very cold and firm, about 30 minutes."
+    - "Prepare the royal icing: Combine powdered sugar and meringue powder in a large bowl. Add ⅔ cup water and beat with an electric mixer on medium until thick and glossy, about 7 minutes. Check the consistency of the icing: When you drizzle the icing over itself, it should take 10 seconds to reincorporate. Add more water, 1 teaspoon at a time as necessary, to reach that consistency."
+    - "Separate icing into 5 bowls and tint 4 as desired, leaving one white. Cover and let stand at room temperature for 30 minutes."
+    - "Heat oven to 350 degrees. Line 2 baking sheets with parchment paper."
+    - "Pull the dough from the fridge, and, working quickly, cut dough into 1-by-2½-inch rectangles. If dough is still cold, separate rectangles and place on prepared baking sheets ¼ inch apart. If the dough has gotten warm, chill (or freeze) it until cold before baking."
+    - "Bake, rotating halfway through, until golden brown, 10 to 12 minutes. Transfer cookies to a rack to cool completely, about 30 minutes. Set the rack over a parchment-lined sheet and line up the cookies, sides touching, in rows of 8."
+    - "Set another rack over a parchment-lined sheet. Into a small (4-inch-diameter) bowl, spoon some of each color so you have several parallel bands of colored icing. (Cover any unused icing.) Pour icing in thin ribbons over the cookies moving left to right, then right to left and back again, filling in holes, until you run out. Repeat with more icing. Immediately and carefully separate cookies, one by one, with an offset spatula and transfer to the clean rack."
+    - "Let the cookies stand at room temperature, uncovered, until set, at least 6 hours."
+  notes: Make the dough and refrigerate it, well wrapped in plastic wrap, for up to 3 days or freeze it for up to 1 month. Alternatively, you can freeze the baked cookies, without icing, well wrapped for up to 3 months.
+
+- title: Hot Chocolate Cookies
+  year: 2025
+  image: images/hot_chocolate.png
+  makes: 36 cookies
+  story: |
+    **I’m Dreaming of a White Christmas**
+
+    Did you know that, so far this winter, Chicago has had 17.6" of snow?
+
+    In honor of all of us making it through that much winter already, please enjoy this hot chocolate cookie! The chocolate cookie, dotted with mini marshmallows, is just as cozy and comforting as warming up in front of a fireplace sipping hot cocoa.
   ingredients:
     - 1 cup butter, softened
-    - 1 cup brown sugar
-    - 2 eggs
-    - 3 cups rolled oats
-    - 1 1/2 cups flour
-    - 1 cup raisins
+    - 1 cup sugar
+    - ⅔ cup brown sugar
+    - 2 large eggs
+    - 1 teaspoon vanilla
+    - 3 ¼ cups all-purpose flour
+    - 4 packages of hot cocoa mix (or ¾ cup of hot cocoa mix)
+    - 1 teaspoon salt
+    - 1 teaspoon baking soda
+    - 2 teaspoons baking powder
+    - 1 cup chocolate chips
+    - 1 cup freeze dried mini marshmallows (like Mallow Bits)
   steps:
-    - Preheat oven to 350°F (175°C).
-    - Cream butter and sugar, then beat in eggs.
-    - Stir in flour and oats, then fold in raisins.
-    - Bake 10-12 minutes.
+    - "Beat butter and sugars in a large bowl with a standing mixer until light and fluffy. Add eggs and vanilla; mix well."
+    - "In a separate bowl combine dry ingredients. Gradually beat dry ingredients into butter mixture until blended. Stir in chocolate chips. Cover and chill for at least 30 minutes and up to 24 hours. Add freeze dried marshmallows after chilling."
+    - "When ready to bake, preheat the oven to 350 degrees. Drop 2 tablespoons of dough, 2 inches apart, onto baking sheets lined with silicone baking mats or parchment paper. Bake for 9 to 11 minutes or until edges are lightly browned. Cool on baking sheets 5 minutes; remove to wire racks and cool."
+
+- title: Peanut Butter Blossoms
+  year: 2025
+  image: images/peanut_butter_blossom_2025.png
+  makes: 36 cookies
+  story: |
+    **Tony's Favorite (and I'm Not Talking About Gizmo)**
+
+    This is—hands down—Tony's favorite cookie.
+
+    That’s it. That’s the whole reason it’s in this cookie line-up. Katie was told Tony would not do a cookie box without this legend.
+
+    Salty and sweet, made of soft dough rolled in crunchy sugar, the peanut butter blossom is a certified crowd pleaser. If you pop by unexpectedly any quiet weekend, you'd have a pretty good chance of arriving just when Katie was pulling a tray of fresh peanut butter blossoms out of the oven.
+  ingredients:
+    - ½ cup granulated sugar
+    - ½ cup packed brown sugar
+    - ½ cup creamy peanut butter
+    - ½ cup salted butter, softened
+    - 1 large egg
+    - 1 ½ cups all-purpose flour
+    - ¾ teaspoon baking soda
+    - ½ teaspoon baking powder
+    - Additional granulated sugar
+    - 36 kisses, unwrapped
+  steps:
+    - "Heat oven to 375°F."
+    - "In a large bowl, beat ½ cup granulated sugar, the brown sugar, peanut butter, the butter and egg with an electric mixer on medium speed, or mix with a spoon, until well blended. Stir in flour, baking soda and baking powder until thoroughly blended and dough forms."
+    - "Shape dough into 1-inch balls; roll in additional granulated sugar. Place on ungreased cookie sheets, about 2 inches apart."
+    - "Bake one cookie sheet at a time for 8 to 10 minutes or until edges are light golden brown. Remove from the oven and immediately press 1 milk chocolate candy in the center of each cookie. Remove from cookie sheet to cooling rack. Repeat with additional cookie sheets."
+    - "Cool cookies until chocolate candies are set up, about 1 hour. Store in an airtight container in a single layer between sheets of waxed paper."
