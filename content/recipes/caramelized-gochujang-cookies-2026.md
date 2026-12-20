@@ -3,6 +3,7 @@ title: "Caramelized Gochujang Cookies"
 year: 2026
 weight: 1
 image: "images/caramelized_gochujang.png"
+extra_images: ["images/gizmo_bubble.jpeg"]
 ---
 
 **Arirang: What is your love song?**

@@ -6,6 +6,13 @@
   {{ with .Params.image }}
     <img class="recipe-img" src="{{ . | relURL }}" alt="{{ $.Title }}">
   {{ end }}
+  {{ with .Params.extra_images }}
+    <div class="extra-images">
+      {{ range . }}
+        <img src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy">
+      {{ end }}
+    </div>
+  {{ end }}
   {{ .Content }}
 </article>
 {{ end }}

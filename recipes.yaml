@@ -1,6 +1,8 @@
 - title: Caramelized Gochujang Cookies
   year: 2026
   image: images/caramelized_gochujang.png
+  extra_images:
+    - images/gizmo_bubble.jpeg
   makes: 8 large cookies
   # TODO: your blurb broke off at "No matter..." - finish that sentence in the story below
   story: |

@@ -43,6 +43,9 @@ for position, r in enumerate(recipes, 1):
     if r.get("image"):
         front.append(f"image: {json.dumps(r['image'])}")
 
+    if r.get("extra_images"):
+        front.append(f"extra_images: {json.dumps(r['extra_images'])}")
+
     makes = f"**Makes:** {r['makes']}\n\n" if r.get("makes") else ""
     notes = f"\n**Notes:** {r['notes']}\n" if r.get("notes") else ""
 
