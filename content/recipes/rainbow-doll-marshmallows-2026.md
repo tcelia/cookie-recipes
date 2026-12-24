@@ -6,7 +6,7 @@ image: "images/rainbow_marshmallows.png"
 extra_images: ["images/crew_pride.png", "images/crew_pride_2.png", "images/tony_dome.png"]
 ---
 
-Protect the Dolls!
+**Protect the Dolls!**
 
 “Come with me!” Domé grabs my hand and we’re weaving through the crowd before I can answer. We’re both wearing fairy wings and giggling. Clouds of iridescent bubbles float above us and Chappell Roan is singing about the Pink Pony Club. Everyone else is also giggling and dancing and drinking mimosas in the early Sunday sunshine. We stop and I gasp. Because I am in the presence of royalty: the Plastique Tiara and the Monét X Change are perched on a glittering parade float, corseted and resplendent, before us.
 
