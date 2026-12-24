@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.LanguageCode }}">
+<html lang="{{ site.Language.Locale }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
 <body>
-    <header class="site-header">
+  <header class="site-header">
     <a class="logo" href="{{ site.Home.RelPermalink }}">🍪 {{ site.Title }}</a>
     <nav>
       {{ range site.Params.years }}
@@ -19,6 +19,30 @@
   <main>
     {{ block "main" . }}{{ end }}
   </main>
-  <footer>Baked with Love</footer>
+  <footer>Baked with Hugo</footer>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""></div>
+  <script>
+    (function () {
+      var box = document.getElementById('lightbox');
+      var big = box.querySelector('img');
+      function close() {
+        box.hidden = true;
+        document.body.classList.remove('no-scroll');
+      }
+      document.querySelectorAll('.recipe img, .hero-img').forEach(function (img) {
+        img.addEventListener('click', function () {
+          big.src = img.currentSrc || img.src;
+          big.alt = img.alt;
+          box.hidden = false;
+          document.body.classList.add('no-scroll');
+        });
+      });
+      box.addEventListener('click', close);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') close();
+      });
+    })();
+  </script>
 </body>
 </html>
