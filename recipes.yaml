@@ -2,21 +2,29 @@
   year: 2026
   image: images/caramelized_gochujang.png
   extra_images:
-    - images/gizmo_bubble.jpeg
+    - images/crew_bts.png
+    - images/katie_bts.png
+    - images/jumbotron.png
+    - images/bts.png
+    - images/tony_katie_bts.png
   makes: 8 large cookies
-  # TODO: your blurb broke off at "No matter..." - finish that sentence in the story below
   story: |
     **Arirang: What is your love song?**
-
-    I truly think that everyone in life should be a “sucker” for something.
-
-    Life can be disappointing and tough and messy—everyone needs something that brings them an endless well of joy. For me, it’s BTS.
-
-    I am truly a sucker for BTS.
-
-    맛있는!
-
-    Gochujang, the fermented Korean chile paste, offers intrigue in this otherwise classic chewy sugar cookie. A gentle amount of ground cinnamon lends snickerdoodle vibes, and the dough is raked through with ripples of clay-red gochujang “caramel,” in which brown sugar and butter mellow the chile’s heat. Mixing this dough by hand is highly recommended for the most defined crinkles and the chewiest texture.
+    
+    If you know Katie at all, you knew there would be a BTS cookie in this year’s box.
+    
+    Her favorite band, a group of 7 Korean idols, had taken a break from the spotlight to serve their required military service. After 4 long years, all 7 were (finally!!!) reunited and ready to drop an album and tour in 2026. 
+    
+    The album, Arirang, is named after a centuries-old Korean folk song. It’s a love song that doesn’t just focus on the sweet happily-ever-after but, instead, sings of separation, deep longing, and the enduring hope for reunion. It captures both the bittersweet ache of parting, and the resilience needed to endure distance. 
+    
+    Like BTS’s return to their Korean heritage with Arirang, this cookie highlights another traditional Korean staple: Gochujang! The salty, clay-red, fermented chili paste is swirled into a big-as-BTS sugar cookie and caramelized with ribbons of brown sugar and cinnamon. 
+    
+    맛있어요! 
+    (“mas-is-seo-yo,” it’s delicious!)
+    
+    Katie was lucky enough to have a very BTS year. There was the listening party at Rattleback Records in Chicago with Rachel, the 3am CST comeback concert Netflix livestreamed from Seoul that lit up her group chats, and seeing BTS’s Arirang concert twice this summer: with Tony in Chicago and with Rachael & Amanda in New Jersey (where they made it on to the jumbotron!). 
+    
+    We hope that these cookies bring you the same endless well of joy that BTS brings Katie.
   ingredients:
     - ½ cup (8 tablespoons) unsalted butter, very soft
     - 2 packed tablespoons dark brown sugar
@@ -39,20 +47,23 @@
 - title: Iced Oatmeal Cookies
   year: 2026
   image: images/iced_oatmeal.png
+  extra_images:
+    - images/hono_gizmo.png
+    - images/hono_usa.jpg
+    - images/hono_pizza.jpg
   makes: 15 cookies
-  # TODO: your blurb ended with "so good that they'll…….?." - finish that sentence in the story below
   story: |
     **Hono’s American Cooking School**
-
-    For the past two summers, our American friend, Hugh, and our Japanese friend, Hono, have made the trip from Osaka to Chicago to spend time with us. The visits are full of late nights (with Tony bartending as the giggles get louder), movie marathons, playing tourist, and lots of cooking.
-
-    Once we get in the kitchen, the trips turn into cultural culinary exchanges. Hono makes us cozy tofu broths with soba noodles, simple salads dotted with fresh herbs (plucked straight from Katie’s gardens), and rich, golden curry poured generously over sticky mountains of fluffy rice.
-
+    
+    For the past two summers, our American friend, Hugh, and our Japanese friend, Hono, have made the long trip from Osaka to Chicago to spend time with us. The visits are full of late nights (with Tony bartending as the giggles get louder), movie marathons, playing tourist, and lots of cooking. 
+    
+    Once we get in the kitchen, the trips turn into cultural culinary exchanges. Hono makes us cozy tofu broths with soba noodles, simple salads dotted with fresh herbs (plucked straight from Katie’s gardens), and rich, golden curry poured generously over sticky mountains of fluffy rice. 
+    
     And Hono always asks us to teach her how to make American food.
-
-    While Tony shows her the secrets of lace-edged Detroit style pizzas and smoked ribs that take a full day of magic to perfect (and require a Hamm’s in hand), Katie bakes classic cookies. The kind of cookies that are so nostalgic, so engrained in growing up as an American that, with one bite, they send you straight back to your childhood. This year, that included these iced oatmeal cookies.
-
-    Oatmeal cookies first appeared in the 1890s, at a time when American industry was heavily promoting the newly invented rolled oats. This will become your favorite way to use rolled oats. Chewy and soft, sweetened with a glossy coat of melted icing and the perfect dash of cinnamon.
+    
+    While Tony shows her the secrets of lace-edged Detroit style pizzas and smoked ribs that take a full day of magic to perfect (and require a Hamm’s in hand), Katie bakes classic cookies. The kind of cookies that are so nostalgic, so ingrained in growing up as an American that—with one bite—they send you straight back to your childhood. 
+    
+    This year, that included these iced oatmeal cookies. Chewy and soft, sweetened with a glossy coat of melted icing and the perfect dash of cinnamon, these cookies are so good that they can make even a born-and-bred Osakan feel American.
   ingredients:
     - group: For the cookies
       items:
@@ -83,8 +94,10 @@
   makes: 36 cookies
   story: |
     **Tony’s favorite cookie**
-
-    There is an old saying "not all heroes wear capes". As you eat these cookies, I want you to think of Tony heroically turning down lesser cookies to ensure you all got peanut butter blossoms again.
+    
+    Here it is again: Tony’s all-time favorite cookies. 
+    
+    There will probably never be a Celia Cookie Box without featuring a peanut butter blossom. Salty and sweet, made of soft dough rolled in crunchy sugar, the peanut butter blossom is a certified banger and forever a crowd pleaser.
   ingredients:
     - ½ cup granulated sugar
     - ½ cup packed brown sugar
@@ -106,11 +119,26 @@
 - title: Cinnamon Toast Crunchies
   year: 2026
   image: images/cinnamon_toast_crunchies.png
+  extra_images:
+    - images/mariachi.png
+    - images/tony_katie_mexico.png
+    - images/tony_mexico_2.png
+    - images/totem.png
+    - images/katie_mexico.png
+    - images/tony_mexico.png
   makes: 60 small cookies
   story: |
-    **Churros on the beach at midnight**
-
-    There’s no wrong way to enjoy these crunchies: by the handful, topping some ice cream, or in a big bowl of milk.
+    **CDMX y Playa del Carmen**
+    
+    From the moment we landed in Mexico City we were in love. 
+    
+    We tried to do it all. Hunted rare Diego Rivera mosaics in La Condessa, ate an endless amount of tacos and scorched garlic rice and arrachera on baguettes, painted mythical alebrijes with a local artist, drank hot chocolate spiked with cinnamon for breakfast, wandered around the Plaza de la Constitución, the most famous zócalo in Mexico City (maybe you’ve seen James Bond protect it in the Day of the Dead parade in the opening scene of Spectre). We walked under purple-leaved jacaranda trees, tried pulque—a fermented and sweet and mildly alcoholic guava drink (thick, almost gooey, and served in a glass that looks like a skull)—and learned how to swear at a Lucha Libre match (it was pinche hermosa!)
+    
+    And that was just the beginning! After soaking up the city, we moved to the coast to Playa del Carmen where Tony scuba-ed the cenotes and Cozumel reefs (spotting bull sharks, sea turtles, and sting rays) every day until the main event: Shelby and Mike’s wedding! 
+    
+    A wedding is always fun but a wedding in Mexico—especially one with a full band, light-up disco dance floor, and churros on the beach at midnight—is an experience! 
+    
+    In your cookie box, you’ll find these bite-sized, cinnamon-sprinkled reminders of the wild and wonderful time we had in Mexico. There’s no wrong way to enjoy these crunchies: by the handful, topping some ice cream, or in a big bowl of milk.
   ingredients:
     - ¼ cup sugar
     - 1 tablespoon cinnamon
@@ -126,9 +154,19 @@
 - title: Ginger Chocolate Cherry Cookies
   year: 2026
   image: images/ginger_chocolate_cherry.png
+  extra_images:
+    - images/family_wi_2.png
   makes: 24 cookies
   story: |
-    Write the story of these cookies here.
+    **Cozymaxxing**
+    
+    “I love your matching sherpas,” says the Dutch Bros barista as she hands us our matching lattes.
+    
+    “Thanks! We’re having a very cozy weekend.” 
+    
+    For our 17th (!!!) wedding anniversary this year, Tony and I escaped Chicago (with Gizmo, of course) in our matching sherpas for the Wisconsin woods. We rented a little A-frame cabin where we did puzzles by the fireplace, hiked under a gloomy November sky while turkey vultures swooped above us, listened to podcasts and ate pastries, watched the sunsets melt into stars, went for long Gizmo-led walks, and drank chocolate cherry lattes. 
+    
+    This ginger chocolate cherry cookie is that cozymaxxing weekend encapsulated. The sugared finish gives them little crunch (like that sharp November wind), but they’re so chewy and delish on the inside.
   ingredients:
     - ½ cup turbinado sugar
     - ¾ cup granulated sugar
@@ -156,11 +194,19 @@
 - title: Rainbow Doll Marshmallows
   year: 2026
   image: images/rainbow_marshmallows.png
+  extra_images:
+    - images/crew_pride.png
+    - images/crew_pride_2.png
+    - images/tony_dome.png
   makes: 36 marshmallows
   story: |
     Protect the Dolls!
-
-    Dream come true! Walking the parade with my friends. Plastique tiara and Monet
+    
+    “Come with me!” Domé grabs my hand and we’re weaving through the crowd before I can answer. We’re both wearing fairy wings and giggling. Clouds of iridescent bubbles float above us and Chappell Roan is singing about the Pink Pony Club. Everyone else is also giggling and dancing and drinking mimosas in the early Sunday sunshine. We stop and I gasp. Because I am in the presence of royalty: the Plastique Tiara and the Monét X Change are perched on a glittering parade float, corseted and resplendent, before us.
+    
+    Walking in the Chicago Pride Parade this sumer was a real dream-come-true moment for us. Being able to support our dearest friends in a way that was overwhelmingly full of joy and light and rainbows and sparkles was—by far!—one of our most beautiful moments in 2026. These marshmallows are the perfect distillation of that memory: light and beautiful and sweet and made with love. You’ll find two versions of decoration on your ‘mellows—rainbow colored to mirror the traditional LGBTQIA+ Pride flag; and pastel pink and blue to echo the Transgender Pride flag. 
+    
+    To our lovely queer friends who bravely live their most authentic selves every day: thank you for trusting us with your truth. Thank you for being in our lives. We will always be proud to walk alongside you, every day of every year.
   ingredients:
     - 1 cup water, divided
     - 2 (¼-ounce) envelopes unflavored gelatin

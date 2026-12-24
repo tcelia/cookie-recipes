@@ -7,7 +7,9 @@ image: "images/peanut_butter_blossoms.jpg"
 
 **Tony’s favorite cookie**
 
-There is an old saying "not all heroes wear capes". As you eat these cookies, I want you to think of Tony heroically turning down lesser cookies to ensure you all got peanut butter blossoms again.
+Here it is again: Tony’s all-time favorite cookies. 
+
+There will probably never be a Celia Cookie Box without featuring a peanut butter blossom. Salty and sweet, made of soft dough rolled in crunchy sugar, the peanut butter blossom is a certified banger and forever a crowd pleaser.
 
 **Makes:** 36 cookies
 

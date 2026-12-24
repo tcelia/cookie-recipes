@@ -3,9 +3,18 @@ title: "Ginger Chocolate Cherry Cookies"
 year: 2026
 weight: 5
 image: "images/ginger_chocolate_cherry.png"
+extra_images: ["images/family_wi_2.png"]
 ---
 
-Write the story of these cookies here.
+**Cozymaxxing**
+
+“I love your matching sherpas,” says the Dutch Bros barista as she hands us our matching lattes.
+
+“Thanks! We’re having a very cozy weekend.” 
+
+For our 17th (!!!) wedding anniversary this year, Tony and I escaped Chicago (with Gizmo, of course) in our matching sherpas for the Wisconsin woods. We rented a little A-frame cabin where we did puzzles by the fireplace, hiked under a gloomy November sky while turkey vultures swooped above us, listened to podcasts and ate pastries, watched the sunsets melt into stars, went for long Gizmo-led walks, and drank chocolate cherry lattes. 
+
+This ginger chocolate cherry cookie is that cozymaxxing weekend encapsulated. The sugared finish gives them little crunch (like that sharp November wind), but they’re so chewy and delish on the inside.
 
 **Makes:** 24 cookies
 

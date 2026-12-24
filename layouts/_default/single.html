@@ -1,6 +1,6 @@
 {{ define "main" }}
 <article class="recipe">
-  <p><a href="{{ "/" | relURL }}">← All cookies</a></p>
+  <p><a href="{{ site.Home.RelPermalink }}">← All cookies</a></p>
   <h1>{{ .Title }}</h1>
   <p class="year-label">{{ .Params.year }}</p>
   {{ with .Params.image }}

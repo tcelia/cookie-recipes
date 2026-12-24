@@ -3,20 +3,25 @@ title: "Caramelized Gochujang Cookies"
 year: 2026
 weight: 1
 image: "images/caramelized_gochujang.png"
-extra_images: ["images/gizmo_bubble.jpeg"]
+extra_images: ["images/crew_bts.png", "images/katie_bts.png", "images/jumbotron.png", "images/bts.png", "images/tony_katie_bts.png"]
 ---
 
 **Arirang: What is your love song?**
 
-I truly think that everyone in life should be a “sucker” for something.
+If you know Katie at all, you knew there would be a BTS cookie in this year’s box.
 
-Life can be disappointing and tough and messy—everyone needs something that brings them an endless well of joy. For me, it’s BTS.
+Her favorite band, a group of 7 Korean idols, had taken a break from the spotlight to serve their required military service. After 4 long years, all 7 were (finally!!!) reunited and ready to drop an album and tour in 2026. 
 
-I am truly a sucker for BTS.
+The album, Arirang, is named after a centuries-old Korean folk song. It’s a love song that doesn’t just focus on the sweet happily-ever-after but, instead, sings of separation, deep longing, and the enduring hope for reunion. It captures both the bittersweet ache of parting, and the resilience needed to endure distance. 
 
-맛있는!
+Like BTS’s return to their Korean heritage with Arirang, this cookie highlights another traditional Korean staple: Gochujang! The salty, clay-red, fermented chili paste is swirled into a big-as-BTS sugar cookie and caramelized with ribbons of brown sugar and cinnamon. 
 
-Gochujang, the fermented Korean chile paste, offers intrigue in this otherwise classic chewy sugar cookie. A gentle amount of ground cinnamon lends snickerdoodle vibes, and the dough is raked through with ripples of clay-red gochujang “caramel,” in which brown sugar and butter mellow the chile’s heat. Mixing this dough by hand is highly recommended for the most defined crinkles and the chewiest texture.
+맛있어요! 
+(“mas-is-seo-yo,” it’s delicious!)
+
+Katie was lucky enough to have a very BTS year. There was the listening party at Rattleback Records in Chicago with Rachel, the 3am CST comeback concert Netflix livestreamed from Seoul that lit up her group chats, and seeing BTS’s Arirang concert twice this summer: with Tony in Chicago and with Rachael & Amanda in New Jersey (where they made it on to the jumbotron!). 
+
+We hope that these cookies bring you the same endless well of joy that BTS brings Katie.
 
 **Makes:** 8 large cookies
 

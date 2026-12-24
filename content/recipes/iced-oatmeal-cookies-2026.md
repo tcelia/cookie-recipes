@@ -3,19 +3,20 @@ title: "Iced Oatmeal Cookies"
 year: 2026
 weight: 2
 image: "images/iced_oatmeal.png"
+extra_images: ["images/hono_gizmo.png", "images/hono_usa.jpg", "images/hono_pizza.jpg"]
 ---
 
 **Hono’s American Cooking School**
 
-For the past two summers, our American friend, Hugh, and our Japanese friend, Hono, have made the trip from Osaka to Chicago to spend time with us. The visits are full of late nights (with Tony bartending as the giggles get louder), movie marathons, playing tourist, and lots of cooking.
+For the past two summers, our American friend, Hugh, and our Japanese friend, Hono, have made the long trip from Osaka to Chicago to spend time with us. The visits are full of late nights (with Tony bartending as the giggles get louder), movie marathons, playing tourist, and lots of cooking. 
 
-Once we get in the kitchen, the trips turn into cultural culinary exchanges. Hono makes us cozy tofu broths with soba noodles, simple salads dotted with fresh herbs (plucked straight from Katie’s gardens), and rich, golden curry poured generously over sticky mountains of fluffy rice.
+Once we get in the kitchen, the trips turn into cultural culinary exchanges. Hono makes us cozy tofu broths with soba noodles, simple salads dotted with fresh herbs (plucked straight from Katie’s gardens), and rich, golden curry poured generously over sticky mountains of fluffy rice. 
 
 And Hono always asks us to teach her how to make American food.
 
-While Tony shows her the secrets of lace-edged Detroit style pizzas and smoked ribs that take a full day of magic to perfect (and require a Hamm’s in hand), Katie bakes classic cookies. The kind of cookies that are so nostalgic, so engrained in growing up as an American that, with one bite, they send you straight back to your childhood. This year, that included these iced oatmeal cookies.
+While Tony shows her the secrets of lace-edged Detroit style pizzas and smoked ribs that take a full day of magic to perfect (and require a Hamm’s in hand), Katie bakes classic cookies. The kind of cookies that are so nostalgic, so ingrained in growing up as an American that—with one bite—they send you straight back to your childhood. 
 
-Oatmeal cookies first appeared in the 1890s, at a time when American industry was heavily promoting the newly invented rolled oats. This will become your favorite way to use rolled oats. Chewy and soft, sweetened with a glossy coat of melted icing and the perfect dash of cinnamon.
+This year, that included these iced oatmeal cookies. Chewy and soft, sweetened with a glossy coat of melted icing and the perfect dash of cinnamon, these cookies are so good that they can make even a born-and-bred Osakan feel American.
 
 **Makes:** 15 cookies
 

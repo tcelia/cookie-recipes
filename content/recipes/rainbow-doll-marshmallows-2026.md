@@ -3,11 +3,16 @@ title: "Rainbow Doll Marshmallows"
 year: 2026
 weight: 6
 image: "images/rainbow_marshmallows.png"
+extra_images: ["images/crew_pride.png", "images/crew_pride_2.png", "images/tony_dome.png"]
 ---
 
 Protect the Dolls!
 
-Dream come true! Walking the parade with my friends. Plastique tiara and Monet
+“Come with me!” Domé grabs my hand and we’re weaving through the crowd before I can answer. We’re both wearing fairy wings and giggling. Clouds of iridescent bubbles float above us and Chappell Roan is singing about the Pink Pony Club. Everyone else is also giggling and dancing and drinking mimosas in the early Sunday sunshine. We stop and I gasp. Because I am in the presence of royalty: the Plastique Tiara and the Monét X Change are perched on a glittering parade float, corseted and resplendent, before us.
+
+Walking in the Chicago Pride Parade this sumer was a real dream-come-true moment for us. Being able to support our dearest friends in a way that was overwhelmingly full of joy and light and rainbows and sparkles was—by far!—one of our most beautiful moments in 2026. These marshmallows are the perfect distillation of that memory: light and beautiful and sweet and made with love. You’ll find two versions of decoration on your ‘mellows—rainbow colored to mirror the traditional LGBTQIA+ Pride flag; and pastel pink and blue to echo the Transgender Pride flag. 
+
+To our lovely queer friends who bravely live their most authentic selves every day: thank you for trusting us with your truth. Thank you for being in our lives. We will always be proud to walk alongside you, every day of every year.
 
 **Makes:** 36 marshmallows
 

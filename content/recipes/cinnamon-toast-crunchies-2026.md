@@ -3,11 +3,20 @@ title: "Cinnamon Toast Crunchies"
 year: 2026
 weight: 4
 image: "images/cinnamon_toast_crunchies.png"
+extra_images: ["images/mariachi.png", "images/tony_katie_mexico.png", "images/tony_mexico_2.png", "images/totem.png", "images/katie_mexico.png", "images/tony_mexico.png"]
 ---
 
-**Churros on the beach at midnight**
+**CDMX y Playa del Carmen**
 
-There’s no wrong way to enjoy these crunchies: by the handful, topping some ice cream, or in a big bowl of milk.
+From the moment we landed in Mexico City we were in love. 
+
+We tried to do it all. Hunted rare Diego Rivera mosaics in La Condessa, ate an endless amount of tacos and scorched garlic rice and arrachera on baguettes, painted mythical alebrijes with a local artist, drank hot chocolate spiked with cinnamon for breakfast, wandered around the Plaza de la Constitución, the most famous zócalo in Mexico City (maybe you’ve seen James Bond protect it in the Day of the Dead parade in the opening scene of Spectre). We walked under purple-leaved jacaranda trees, tried pulque—a fermented and sweet and mildly alcoholic guava drink (thick, almost gooey, and served in a glass that looks like a skull)—and learned how to swear at a Lucha Libre match (it was pinche hermosa!)
+
+And that was just the beginning! After soaking up the city, we moved to the coast to Playa del Carmen where Tony scuba-ed the cenotes and Cozumel reefs (spotting bull sharks, sea turtles, and sting rays) every day until the main event: Shelby and Mike’s wedding! 
+
+A wedding is always fun but a wedding in Mexico—especially one with a full band, light-up disco dance floor, and churros on the beach at midnight—is an experience! 
+
+In your cookie box, you’ll find these bite-sized, cinnamon-sprinkled reminders of the wild and wonderful time we had in Mexico. There’s no wrong way to enjoy these crunchies: by the handful, topping some ice cream, or in a big bowl of milk.
 
 **Makes:** 60 small cookies
 
