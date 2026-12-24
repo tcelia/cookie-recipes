@@ -1,5 +1,6 @@
 baseURL = "https://tcelia.github.io/cookie-recipes/"
-languageCode = "en-us"
+locale = "en-US"
+title = "Cookie Recipe Home"
 theme = "PaperMod"
 
 [params]
